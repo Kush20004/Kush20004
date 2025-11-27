@@ -2,15 +2,15 @@
 <h3 align="center">A Passionate MERN Stack Developer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20views&color=0e75b6&style=flat" alt="yourusername" />
+  <img src="https://komarev.com/ghpvc/?username=Kush20004&label=Profile%20views&color=0e75b6&style=flat" alt="Kush20004" />
 </p>
 
 ---
 
 ## 🚀 About Me
-- 🌱 I’m currently learning **Advanced MERN, TypeScript, Next.js**
-- 👨‍💻 All of my projects are available at **[My GitHub Repos](https://github.com/yourusername?tab=repositories)**
-- 💬 Ask me about **React, Node, MongoDB, Express**
+- 🌱 Currently learning **Advanced MERN, TypeScript, MySQL**
+- 👨‍💻 Check out all my projects here: **[My GitHub Repos](https://github.com/Kush20004?tab=repositories)**
+- 💬 Ask me about **React, Node.js, MongoDB, Express, MySQL**
 - ⚡ Fun fact: **I love building real-world apps & solving bugs**
 
 ---
@@ -31,6 +31,7 @@
   <img alt="NodeJS" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
   <img alt="Express" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ### 🛠 Tools & Platforms
@@ -45,19 +46,18 @@
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img width="47%" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical" />
-  <img width="47%" src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical" />
+  <img width="47%" src="https://github-readme-stats.vercel.app/api?username=Kush20004&show_icons=true&theme=radical" />
+  <img width="47%" src="https://github-readme-streak-stats.herokuapp.com/?user=Kush20004&theme=radical" />
 </p>
 
 ---
 
 ## 🌐 Connect With Me
 <p>
-  <a href="https://linkedin.com/in/yourlink"><img height="30" src="https://skillicons.dev/icons?i=linkedin" /></a>
-  <a href="mailto:youremail@gmail.com"><img height="30" src="https://skillicons.dev/icons?i=gmail" /></a>
-  <a href="https://github.com/yourusername"><img height="30" src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="mailto:your-email@gmail.com"><img height="30" src="https://skillicons.dev/icons?i=gmail" /></a>
+  <a href="https://github.com/Kush20004"><img height="30" src="https://skillicons.dev/icons?i=github" /></a>
 </p>
 
 ---
 
-⭐ **Thanks for visiting my profile!**  
+⭐ **Thanks for visiting my profile!**
